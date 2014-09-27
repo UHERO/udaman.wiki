@@ -1,0 +1,2 @@
+## Udaman: UHERO Data Manager
+Udaman is UHERO's data management system. Udaman is a Ruby on Rails applciation, and will therefore require Ruby to by installed. We use RVM to manage our Ruby versions. Udaman is currently running on Ruby version ruby-1.9.2-p290.
